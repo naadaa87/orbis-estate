@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-11-28T11:01:00+09:00",
+  "generatedAt": "2026-11-29T09:50:00+09:00",
   "posts": [
+    {
+      "slug": "small-building-market-price-check",
+      "title": "꼬마빌딩 시세 확인법, 실거래가와 공시지가 배율로 읽기",
+      "category": "market",
+      "status": "scheduled",
+      "url": "/insights/small-building-market-price-check",
+      "date": "2026-11-29T11:00:00+09:00",
+      "updated": null,
+      "description": "꼬마빌딩 시세를 직접 확인하는 순서를 정리했습니다. 실거래가 공개시스템에서 상업업무용 거래를 찾는 법, 토지 평당가와 공시지가 대비 배율 계산 예시(가정), 비교에서 빼야 할 거래, 시세 기록표까지 담았습니다.",
+      "keywords": [
+        "꼬마빌딩 시세",
+        "빌딩 실거래가 조회",
+        "공시지가 배율",
+        "토지 평당가",
+        "중소형 빌딩 시세"
+      ],
+      "readMin": 6,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "commercial-rent-increase-procedure",
       "title": "상가 임대료 인상, 건물주가 지켜야 할 절차와 5% 상한",
