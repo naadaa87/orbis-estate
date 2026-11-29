@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 28 Nov 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>꼬마빌딩 시세 확인법, 실거래가와 공시지가 배율로 읽기</title>
+      <link>https://orbis-estate.com/insights/small-building-market-price-check</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/small-building-market-price-check</guid>
+      <pubDate>Sun, 29 Nov 2026 11:00:00 +0900</pubDate>
+      <category>시장동향</category>
+      <description>꼬마빌딩 시세를 직접 확인하는 순서를 정리했습니다. 실거래가 공개시스템에서 상업업무용 거래를 찾는 법, 토지 평당가와 공시지가 대비 배율 계산 예시(가정), 비교에서 빼야 할 거래, 시세 기록표까지 담았습니다.</description>
+    </item>
     <item>
       <title>상가 임대료 인상, 건물주가 지켜야 할 절차와 5% 상한</title>
       <link>https://orbis-estate.com/insights/commercial-rent-increase-procedure</link>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 26 Oct 2026 19:50:00 +0900</pubDate>
       <category>공실·자산관리</category>
       <description>상가 MD 구성은 빈 층을 채우는 일이 아니라 층마다 역할을 나누는 일입니다. 앵커·체류·생활편의·목적형 업종의 역할, 층별 배치, 영업시간 보완, 충돌 업종, 임대료 구조, 공실 층 유치 순서를 표와 체크리스트로 정리했습니다.</description>
-    </item>
-    <item>
-      <title>부동산 중개보수 계산법: 주택·오피스텔·상가 상한과 협의 방법</title>
-      <link>https://orbis-estate.com/insights/brokerage-fee-guide</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/brokerage-fee-guide</guid>
-      <pubDate>Mon, 26 Oct 2026 19:40:00 +0900</pubDate>
-      <category>계약·법률</category>
-      <description>주택 매매·임대차 중개보수 상한요율표, 주거용 오피스텔 요건과 요율, 상가·토지 0.9% 이내 협의 기준, 월세 거래금액 환산식, 부가세와 지급 시기까지 2026년 10월 현행 법령으로 정리하고 계산 예시를 붙였습니다.</description>
     </item>
   </channel>
 </rss>
