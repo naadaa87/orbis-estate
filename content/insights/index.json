@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-11-29T11:02:00+09:00",
+  "generatedAt": "2026-11-30T09:51:00+09:00",
   "posts": [
+    {
+      "slug": "base-rate-hike-3-25-building-checklist",
+      "title": "기준금리 3.25% 인상, 빌딩·상가 보유자와 매수인이 점검할 것",
+      "category": "market",
+      "status": "scheduled",
+      "url": "/insights/base-rate-hike-3-25-building-checklist",
+      "date": "2026-11-30T11:00:00+09:00",
+      "updated": null,
+      "description": "한국은행이 2026년 11월 26일 기준금리를 연 3.25%로 올렸습니다. 이번 결정문에서 읽을 대목, 변동금리 대출 이자와 DSCR이 얼마나 달라지는지, 요구수익률 0.25%p가 매입가에 주는 영향을 계산 예시(가정)와 보유자·매수인·임차인별 점검표로 정리했습니다.",
+      "keywords": [
+        "기준금리 인상 부동산",
+        "기준금리 3.25%",
+        "금리 인상 상가 대출",
+        "빌딩 대출 이자 부담",
+        "11월 금통위"
+      ],
+      "readMin": 6,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "small-building-market-price-check",
       "title": "꼬마빌딩 시세 확인법, 실거래가와 공시지가 배율로 읽기",
