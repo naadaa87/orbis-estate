@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>테헤란로 상권, 출근·점심·저녁마다 다른 얼굴 읽는 법</title>
+      <link>https://orbis-estate.com/insights/teheran-ro-trade-area-time-of-day</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/teheran-ro-trade-area-time-of-day</guid>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0900</pubDate>
+      <category>상권분석</category>
+      <description>테헤란로 상권은 출근·점심·저녁·주말에 손님과 동선이 크게 달라지는 오피스 상권입니다. 구간별 성격, 서울시 상권분석서비스로 시간대 데이터를 확인하는 순서, 대로변과 이면도로의 차이, 현장 점검표를 정리했습니다.</description>
+    </item>
     <item>
       <title>기준금리 3.25% 인상, 빌딩·상가 보유자와 매수인이 점검할 것</title>
       <link>https://orbis-estate.com/insights/base-rate-hike-3-25-building-checklist</link>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 26 Oct 2026 20:10:00 +0900</pubDate>
       <category>시장동향</category>
       <description>기준금리·대출금리, 한국부동산원 공실률·임대가격지수·투자수익률, 상업업무용 실거래, 상권 개·폐업과 추정매출, 오피스 통계, 건축 인허가를 어디서 언제 확인하고 어떻게 해석하는지 표와 점검 질문으로 정리했습니다.</description>
-    </item>
-    <item>
-      <title>프랜차이즈 출점기준 만드는 법: 점포개발 체크리스트</title>
-      <link>https://orbis-estate.com/insights/franchise-site-criteria</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/franchise-site-criteria</guid>
-      <pubDate>Mon, 26 Oct 2026 20:00:00 +0900</pubDate>
-      <category>브랜드·출점</category>
-      <description>프랜차이즈 출점 전략의 기준이 되는 출점기준표를 상권 유형, 배후수요, 경쟁 거리, 점포 조건, 점유비용 상한으로 나눠 만드는 법과 가맹사업법상 영업지역 설정 의무, 후보지 스코어카드, 가맹 희망 입지 검토 순서를 정리했습니다.</description>
     </item>
   </channel>
 </rss>
