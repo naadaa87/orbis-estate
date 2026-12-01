@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-11-30T11:02:00+09:00",
+  "generatedAt": "2026-12-01T09:53:00+09:00",
   "posts": [
+    {
+      "slug": "teheran-ro-trade-area-time-of-day",
+      "title": "테헤란로 상권, 출근·점심·저녁마다 다른 얼굴 읽는 법",
+      "category": "area",
+      "status": "scheduled",
+      "url": "/insights/teheran-ro-trade-area-time-of-day",
+      "date": "2026-12-01T11:00:00+09:00",
+      "updated": null,
+      "description": "테헤란로 상권은 출근·점심·저녁·주말에 손님과 동선이 크게 달라지는 오피스 상권입니다. 구간별 성격, 서울시 상권분석서비스로 시간대 데이터를 확인하는 순서, 대로변과 이면도로의 차이, 현장 점검표를 정리했습니다.",
+      "keywords": [
+        "테헤란로 상권",
+        "테헤란로 창업",
+        "강남 오피스 상권",
+        "역삼역 상권",
+        "선릉역 상권"
+      ],
+      "readMin": 8,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "base-rate-hike-3-25-building-checklist",
       "title": "기준금리 3.25% 인상, 빌딩·상가 보유자와 매수인이 점검할 것",
