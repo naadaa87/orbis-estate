@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>상가 묵시적 갱신, 되고 나면 무엇이 달라지나</title>
+      <link>https://orbis-estate.com/insights/commercial-lease-implied-renewal</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/commercial-lease-implied-renewal</guid>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 +0900</pubDate>
+      <category>계약·법률</category>
+      <description>상가 계약이 아무 통지 없이 끝나면 생기는 묵시적 갱신의 요건, 갱신 뒤 1년 기간과 임대료 조건, 임차인의 해지 통고 3개월, 환산보증금 기준을 넘는 임대차와의 차이를 표와 일정표로 정리했습니다.</description>
+    </item>
     <item>
       <title>테헤란로 상권, 출근·점심·저녁마다 다른 얼굴 읽는 법</title>
       <link>https://orbis-estate.com/insights/teheran-ro-trade-area-time-of-day</link>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 26 Oct 2026 20:20:00 +0900</pubDate>
       <category>투자전략</category>
       <description>상가 수익률 계산을 표면수익률, 보증금 차감 수익률, 순영업소득(NOI)과 캡레이트, 취득 비용, 대출 레버리지, 렌트프리 실효 임대료 순서로 하나의 계산 예시(가정)에 적용해 보여 주고, 수익률을 부풀리는 다섯 가지 함정을 정리합니다.</description>
-    </item>
-    <item>
-      <title>중소형 빌딩·상가 시장을 읽는 6가지 지표와 확인하는 곳</title>
-      <link>https://orbis-estate.com/insights/commercial-market-indicators</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/commercial-market-indicators</guid>
-      <pubDate>Mon, 26 Oct 2026 20:10:00 +0900</pubDate>
-      <category>시장동향</category>
-      <description>기준금리·대출금리, 한국부동산원 공실률·임대가격지수·투자수익률, 상업업무용 실거래, 상권 개·폐업과 추정매출, 오피스 통계, 건축 인허가를 어디서 언제 확인하고 어떻게 해석하는지 표와 점검 질문으로 정리했습니다.</description>
     </item>
   </channel>
 </rss>

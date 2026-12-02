@@ -49,13 +49,14 @@
 
 ## 읽을거리
 
-- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 54편, 매일 새 글.
+- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 55편, 매일 새 글.
 - [부동산 용어사전](https://orbis-estate.com/glossary): 임대차·투자·상권·등기 용어 70개, 용어마다 개별 페이지.
 - [자주 묻는 질문](https://orbis-estate.com/faq)
 - [회사 소개](https://orbis-estate.com/about) · [대표 소개](https://orbis-estate.com/leadership)
 
 ### 최근 글
 
+- [상가 묵시적 갱신, 되고 나면 무엇이 달라지나](https://orbis-estate.com/insights/commercial-lease-implied-renewal): 상가 계약이 아무 통지 없이 끝나면 생기는 묵시적 갱신의 요건, 갱신 뒤 1년 기간과 임대료 조건, 임차인의 해지 통고 3개월, 환산보증금 기준을 넘는…
 - [테헤란로 상권, 출근·점심·저녁마다 다른 얼굴 읽는 법](https://orbis-estate.com/insights/teheran-ro-trade-area-time-of-day): 테헤란로 상권은 출근·점심·저녁·주말에 손님과 동선이 크게 달라지는 오피스 상권입니다.
 - [기준금리 3.25% 인상, 빌딩·상가 보유자와 매수인이 점검할 것](https://orbis-estate.com/insights/base-rate-hike-3-25-building-checklist): 한국은행이 2026년 11월 26일 기준금리를 연 3.25%로 올렸습니다. 이번 결정문에서 읽을 대목, 변동금리 대출 이자와 DSCR이 얼마나 달라지는지,…
 - [꼬마빌딩 시세 확인법, 실거래가와 공시지가 배율로 읽기](https://orbis-estate.com/insights/small-building-market-price-check): 꼬마빌딩 시세를 직접 확인하는 순서를 정리했습니다. 실거래가 공개시스템에서 상업업무용 거래를 찾는 법, 토지 평당가와 공시지가 대비 배율 계산 예시(가정),…
@@ -67,7 +68,6 @@
 - [1인가구 상권, 혼자 사는 동네에서 업종이 바뀌는 방식](https://orbis-estate.com/insights/single-person-households-neighborhood-retail): 2025년 인구주택총조사에서 1인가구는 824만 가구, 일반가구의 36.6%가 됐습니다.
 - [금리 상승기와 하락기, 상가 수익률 스프레드 읽는 법](https://orbis-estate.com/insights/commercial-yield-spread-interest-rate-cycle): 상가 수익률 스프레드를 국고채 금리와 대출금리 두 기준으로 나눠 정리했습니다. 2026년 11월 금리 수준과 3분기 소득수익률 비교, 금리 상승기·하락기에 같은…
 - [임차인 재계약이 새 임차인보다 나은 경우, 공실 비용으로 계산하기](https://orbis-estate.com/insights/tenant-renewal-vs-new-tenant-vacancy-cost): 상가 임차인 재계약과 새 임차인 유치 중 무엇이 나은지 공실 기간·렌트프리·중개보수·수선비를 넣은 계산 예시(가정)로 비교하고, 갱신요구권과 5% 증액 상한,…
-- [직영점과 가맹점, 브랜드 확장 순서 정하는 법](https://orbis-estate.com/insights/franchise-direct-store-expansion-order): 프랜차이즈 직영점을 몇 곳, 얼마나 운영한 뒤 가맹을 열지 판단하는 기준을 정리했습니다.
 
 ## 파트너
 
