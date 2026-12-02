@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-01T11:02:00+09:00",
+  "generatedAt": "2026-12-02T09:57:00+09:00",
   "posts": [
+    {
+      "slug": "commercial-lease-implied-renewal",
+      "title": "상가 묵시적 갱신, 되고 나면 무엇이 달라지나",
+      "category": "legal",
+      "status": "scheduled",
+      "url": "/insights/commercial-lease-implied-renewal",
+      "date": "2026-12-02T11:00:00+09:00",
+      "updated": null,
+      "description": "상가 계약이 아무 통지 없이 끝나면 생기는 묵시적 갱신의 요건, 갱신 뒤 1년 기간과 임대료 조건, 임차인의 해지 통고 3개월, 환산보증금 기준을 넘는 임대차와의 차이를 표와 일정표로 정리했습니다.",
+      "keywords": [
+        "상가 묵시적 갱신",
+        "상가 묵시적 갱신 해지",
+        "상가임대차법 제10조 제4항",
+        "묵시적 갱신 1년",
+        "상가 계약 자동연장"
+      ],
+      "readMin": 7,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "teheran-ro-trade-area-time-of-day",
       "title": "테헤란로 상권, 출근·점심·저녁마다 다른 얼굴 읽는 법",
