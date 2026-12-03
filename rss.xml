@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>꼬마빌딩 살 때 드는 세금과 비용, 매매가 말고 얼마가 더 드나</title>
+      <link>https://orbis-estate.com/insights/small-building-acquisition-tax-costs</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/small-building-acquisition-tax-costs</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:00 +0900</pubDate>
+      <category>투자전략</category>
+      <description>꼬마빌딩 취득세 4.6%가 어떻게 나뉘는지, 중개보수·국민주택채권·인지세·법무사 비용과 건물분 부가가치세, 잔금 뒤 재산세·종부세까지 매입에 드는 돈을 30억 원 계산 예시(가정)와 준비 자금 점검표로 정리했습니다.</description>
+    </item>
     <item>
       <title>상가 묵시적 갱신, 되고 나면 무엇이 달라지나</title>
       <link>https://orbis-estate.com/insights/commercial-lease-implied-renewal</link>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 26 Oct 2026 20:30:00 +0900</pubDate>
       <category>상권분석</category>
       <description>상권분석 하는 법을 업종·타깃 정의부터 상권 범위, 배후수요, 유동인구, 집객시설, 경쟁, 임대료 부담, 현장 임장까지 8단계로 정리했습니다. 단계마다 볼 지표와 공공 데이터 확인처, 흔한 오해를 함께 적었습니다.</description>
-    </item>
-    <item>
-      <title>상가·빌딩 수익률 계산법: 표면수익률과 실질수익률의 차이</title>
-      <link>https://orbis-estate.com/insights/commercial-yield-calculation</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/commercial-yield-calculation</guid>
-      <pubDate>Mon, 26 Oct 2026 20:20:00 +0900</pubDate>
-      <category>투자전략</category>
-      <description>상가 수익률 계산을 표면수익률, 보증금 차감 수익률, 순영업소득(NOI)과 캡레이트, 취득 비용, 대출 레버리지, 렌트프리 실효 임대료 순서로 하나의 계산 예시(가정)에 적용해 보여 주고, 수익률을 부풀리는 다섯 가지 함정을 정리합니다.</description>
     </item>
   </channel>
 </rss>

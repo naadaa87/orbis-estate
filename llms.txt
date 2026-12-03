@@ -49,13 +49,14 @@
 
 ## 읽을거리
 
-- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 55편, 매일 새 글.
+- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 56편, 매일 새 글.
 - [부동산 용어사전](https://orbis-estate.com/glossary): 임대차·투자·상권·등기 용어 70개, 용어마다 개별 페이지.
 - [자주 묻는 질문](https://orbis-estate.com/faq)
 - [회사 소개](https://orbis-estate.com/about) · [대표 소개](https://orbis-estate.com/leadership)
 
 ### 최근 글
 
+- [꼬마빌딩 살 때 드는 세금과 비용, 매매가 말고 얼마가 더 드나](https://orbis-estate.com/insights/small-building-acquisition-tax-costs): 꼬마빌딩 취득세 4.6%가 어떻게 나뉘는지, 중개보수·국민주택채권·인지세·법무사 비용과 건물분 부가가치세, 잔금 뒤 재산세·종부세까지 매입에 드는 돈을 30억…
 - [상가 묵시적 갱신, 되고 나면 무엇이 달라지나](https://orbis-estate.com/insights/commercial-lease-implied-renewal): 상가 계약이 아무 통지 없이 끝나면 생기는 묵시적 갱신의 요건, 갱신 뒤 1년 기간과 임대료 조건, 임차인의 해지 통고 3개월, 환산보증금 기준을 넘는…
 - [테헤란로 상권, 출근·점심·저녁마다 다른 얼굴 읽는 법](https://orbis-estate.com/insights/teheran-ro-trade-area-time-of-day): 테헤란로 상권은 출근·점심·저녁·주말에 손님과 동선이 크게 달라지는 오피스 상권입니다.
 - [기준금리 3.25% 인상, 빌딩·상가 보유자와 매수인이 점검할 것](https://orbis-estate.com/insights/base-rate-hike-3-25-building-checklist): 한국은행이 2026년 11월 26일 기준금리를 연 3.25%로 올렸습니다. 이번 결정문에서 읽을 대목, 변동금리 대출 이자와 DSCR이 얼마나 달라지는지,…
@@ -67,7 +68,6 @@
 - [상가 임장 체크리스트, 요일·시간대별로 나눠 보는 법](https://orbis-estate.com/insights/retail-site-visit-checklist): 상가 임장은 한 번 가서 분위기를 보는 일이 아니라 요일과 시간대를 나눠 같은 항목을 반복해 기록하는 일입니다.
 - [1인가구 상권, 혼자 사는 동네에서 업종이 바뀌는 방식](https://orbis-estate.com/insights/single-person-households-neighborhood-retail): 2025년 인구주택총조사에서 1인가구는 824만 가구, 일반가구의 36.6%가 됐습니다.
 - [금리 상승기와 하락기, 상가 수익률 스프레드 읽는 법](https://orbis-estate.com/insights/commercial-yield-spread-interest-rate-cycle): 상가 수익률 스프레드를 국고채 금리와 대출금리 두 기준으로 나눠 정리했습니다. 2026년 11월 금리 수준과 3분기 소득수익률 비교, 금리 상승기·하락기에 같은…
-- [임차인 재계약이 새 임차인보다 나은 경우, 공실 비용으로 계산하기](https://orbis-estate.com/insights/tenant-renewal-vs-new-tenant-vacancy-cost): 상가 임차인 재계약과 새 임차인 유치 중 무엇이 나은지 공실 기간·렌트프리·중개보수·수선비를 넣은 계산 예시(가정)로 비교하고, 갱신요구권과 5% 증액 상한,…
 
 ## 파트너
 
