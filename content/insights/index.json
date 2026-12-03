@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-02T11:02:00+09:00",
+  "generatedAt": "2026-12-03T09:51:00+09:00",
   "posts": [
+    {
+      "slug": "small-building-acquisition-tax-costs",
+      "title": "꼬마빌딩 살 때 드는 세금과 비용, 매매가 말고 얼마가 더 드나",
+      "category": "invest",
+      "status": "scheduled",
+      "url": "/insights/small-building-acquisition-tax-costs",
+      "date": "2026-12-03T11:00:00+09:00",
+      "updated": null,
+      "description": "꼬마빌딩 취득세 4.6%가 어떻게 나뉘는지, 중개보수·국민주택채권·인지세·법무사 비용과 건물분 부가가치세, 잔금 뒤 재산세·종부세까지 매입에 드는 돈을 30억 원 계산 예시(가정)와 준비 자금 점검표로 정리했습니다.",
+      "keywords": [
+        "꼬마빌딩 취득세",
+        "빌딩 매입 부대비용",
+        "상가 취득세 4.6%",
+        "건물 매매 부가가치세",
+        "국민주택채권 매입",
+        "빌딩 보유세"
+      ],
+      "readMin": 8,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "commercial-lease-implied-renewal",
       "title": "상가 묵시적 갱신, 되고 나면 무엇이 달라지나",
