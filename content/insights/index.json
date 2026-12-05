@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-04T11:01:00+09:00",
+  "generatedAt": "2026-12-05T09:50:00+09:00",
   "posts": [
+    {
+      "slug": "building-pm-fm-outsourcing-scope",
+      "title": "빌딩 관리 위탁, PM과 FM의 업무 범위 나누는 법",
+      "category": "asset",
+      "status": "scheduled",
+      "url": "/insights/building-pm-fm-outsourcing-scope",
+      "date": "2026-12-05T11:00:00+09:00",
+      "updated": null,
+      "description": "중소형 빌딩 관리 위탁을 맡기기 전에 자산관리(PM)·임대차 관리(LM)·시설관리(FM)의 업무 범위를 나누는 기준, 위탁해도 소유자에게 남는 법정 의무, 월간 보고 항목, 위탁 계약서 점검표를 정리했습니다.",
+      "keywords": [
+        "빌딩 관리 위탁",
+        "PM FM 차이",
+        "건물 관리 위탁 계약",
+        "꼬마빌딩 관리",
+        "시설관리 범위"
+      ],
+      "readMin": 7,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "clinic-opening-location-building-check",
       "title": "병원 개원 입지, 상권보다 먼저 건물 조건을 봅니다",
