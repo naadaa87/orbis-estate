@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>사무실 임대료 시세, 어디서 확인하고 어떻게 읽나</title>
+      <link>https://orbis-estate.com/insights/office-rent-market-price-check</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/office-rent-market-price-check</guid>
+      <pubDate>Sun, 06 Dec 2026 11:00:00 +0900</pubDate>
+      <category>시장동향</category>
+      <description>사무실 임대료 시세를 한국부동산원 통계, 민간 자문사 리포트, 매물 광고에서 각각 어떻게 확인하는지 정리했습니다. 평과 ㎡ 환산, 명목 임대료와 실효임대료의 차이, 전용면적 기준 총비용 계산 예시와 바로 쓰는 시세 조사표를 담았습니다.</description>
+    </item>
     <item>
       <title>빌딩 관리 위탁, PM과 FM의 업무 범위 나누는 법</title>
       <link>https://orbis-estate.com/insights/building-pm-fm-outsourcing-scope</link>
@@ -318,14 +326,6 @@
       <pubDate>Wed, 28 Oct 2026 11:00:00 +0900</pubDate>
       <category>계약·법률</category>
       <description>상가 계약갱신요구권을 언제, 어떤 방식으로 행사해야 하는지와 임대인이 갱신을 거절할 수 있는 8가지 사유를 조문과 대법원 판례 기준으로 정리했습니다. 3기 연체 이력, 재건축 고지, 묵시적 갱신과의 차이, 일정 계산표와 대응 체크리스트를 담았습니다.</description>
-    </item>
-    <item>
-      <title>역세권 상가 입지, 출구 방향이 매출을 가르는 이유</title>
-      <link>https://orbis-estate.com/insights/station-area-retail-exit-direction</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/station-area-retail-exit-direction</guid>
-      <pubDate>Tue, 27 Oct 2026 11:00:00 +0900</pubDate>
-      <category>상권분석</category>
-      <description>역세권 상가를 고를 때 역과의 거리보다 먼저 봐야 할 출구별 이용 성격, 출근·퇴근 방향, 횡단보도와 버스정류장 위치를 현장에서 확인하는 방법과 출구별 관찰 기록표, 후보 점포 비교 기준을 정리했습니다.</description>
     </item>
   </channel>
 </rss>
