@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-05T11:01:00+09:00",
+  "generatedAt": "2026-12-06T09:50:00+09:00",
   "posts": [
+    {
+      "slug": "office-rent-market-price-check",
+      "title": "사무실 임대료 시세, 어디서 확인하고 어떻게 읽나",
+      "category": "market",
+      "status": "scheduled",
+      "url": "/insights/office-rent-market-price-check",
+      "date": "2026-12-06T11:00:00+09:00",
+      "updated": null,
+      "description": "사무실 임대료 시세를 한국부동산원 통계, 민간 자문사 리포트, 매물 광고에서 각각 어떻게 확인하는지 정리했습니다. 평과 ㎡ 환산, 명목 임대료와 실효임대료의 차이, 전용면적 기준 총비용 계산 예시와 바로 쓰는 시세 조사표를 담았습니다.",
+      "keywords": [
+        "사무실 임대료 시세",
+        "오피스 임대료",
+        "사무실 평당 임대료",
+        "실효임대료",
+        "오피스 임대동향"
+      ],
+      "readMin": 8,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "building-pm-fm-outsourcing-scope",
       "title": "빌딩 관리 위탁, PM과 FM의 업무 범위 나누는 법",
