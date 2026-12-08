@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>핫플레이스 상권 임대료, 들어가기 전에 따져 볼 구조와 위험</title>
+      <link>https://orbis-estate.com/insights/hot-place-trade-area-rent-risk</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/hot-place-trade-area-rent-risk</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0900</pubDate>
+      <category>상권분석</category>
+      <description>핫플레이스 상권 임대료가 어떻게 만들어지고 왜 빠르게 오르는지, 환산보증금 9억원을 넘는 계약에서 5% 인상 상한이 빠지는 이유, 젠트리피케이션 신호를 데이터로 읽는 법, 계약서에 남길 조건과 점검표를 정리했습니다.</description>
+    </item>
     <item>
       <title>오프라인 매장 입지 트렌드, 체험형 매장이 찾는 자리</title>
       <link>https://orbis-estate.com/insights/offline-store-location-experiential-retail</link>
@@ -318,14 +326,6 @@
       <pubDate>Fri, 30 Oct 2026 11:00:00 +0900</pubDate>
       <category>브랜드·출점</category>
       <description>매출 대비 임대료 비율을 월세만이 아니라 관리비·보증금·인테리어까지 묶은 점유비용으로 계산하는 법, 손익표에서 임대료 상한을 거꾸로 구하는 순서, 매출 변화에 따른 민감도표, 계약 조건에 반영할 점검 항목을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>꼬마빌딩 대출, LTV·DSCR로 감당할 수 있는 이자 계산하기</title>
-      <link>https://orbis-estate.com/insights/small-building-loan-ltv-dscr</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/small-building-loan-ltv-dscr</guid>
-      <pubDate>Thu, 29 Oct 2026 11:00:00 +0900</pubDate>
-      <category>투자전략</category>
-      <description>꼬마빌딩 대출을 받기 전에 LTV, DSCR, RTI가 각각 무엇을 재는지와 계산 방법을 정리했습니다. 기준금리 3.00% 시기 금리 변동에 따른 이자 민감도 표, 감당 가능한 대출액 역산법, 금융기관에 묻기 전 점검표를 계산 예시(가정)로 담았습니다.</description>
     </item>
   </channel>
 </rss>
