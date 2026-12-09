@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-08T11:01:00+09:00",
+  "generatedAt": "2026-12-09T09:50:00+09:00",
   "posts": [
+    {
+      "slug": "commercial-lease-over-converted-deposit-threshold",
+      "title": "환산보증금 기준을 넘는 상가 임차인이 챙길 것",
+      "category": "legal",
+      "status": "scheduled",
+      "url": "/insights/commercial-lease-over-converted-deposit-threshold",
+      "date": "2026-12-09T11:00:00+09:00",
+      "updated": null,
+      "description": "서울 9억원 등 환산보증금 기준을 넘는 상가 임대차에서 상가임대차법 어떤 조항이 적용되고 어떤 조항이 빠지는지 표로 정리하고, 우선변제권 대신 보증금을 지키는 전세권·임차권 등기와 계약서 특약을 짚었습니다.",
+      "keywords": [
+        "환산보증금 초과",
+        "환산보증금 초과 상가 임차인",
+        "상가임대차법 적용범위",
+        "환산보증금 9억 초과",
+        "상가 전세권 설정"
+      ],
+      "readMin": 7,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "hot-place-trade-area-rent-risk",
       "title": "핫플레이스 상권 임대료, 들어가기 전에 따져 볼 구조와 위험",
