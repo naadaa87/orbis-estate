@@ -39,7 +39,7 @@
 
 ## legal · 계약·법률 (수)
 - [x] 상가 묵시적 갱신이 되면 달라지는 것 | 상가 묵시적 갱신 | 요건, 갱신 기간, 임차인의 해지 통고, 환산보증금 초과 임대차와의 차이 → commercial-lease-implied-renewal
-- [ ] 환산보증금 기준을 넘는 상가 임차인이 챙길 것 | 환산보증금 초과 | 적용되는 조항과 안 되는 조항 표, 전세권 설정 등 다른 보호 수단. /tools/converted-deposit 연결
+- [x] 환산보증금 기준을 넘는 상가 임차인이 챙길 것 | 환산보증금 초과 | 적용되는 조항과 안 되는 조항 표, 전세권 설정 등 다른 보호 수단. /tools/converted-deposit 연결 → commercial-lease-over-converted-deposit-threshold
 - [ ] 상가 임대차 계약서 특약, 빠뜨리기 쉬운 항목 | 상가 임대차 특약 | 원상복구·업종·중도해지·관리비·권리금 특약에서 확인할 문장
 - [x] 상가 계약갱신요구권, 행사 방법과 임대인이 거절할 수 있는 경우 | 계약갱신요구권 거절 | 제10조 제1항 각호 정리 → commercial-lease-renewal-refusal
 - [x] 상가 월세가 밀렸을 때: 3기 연체와 계약 해지 | 상가 월세 연체 | 제10조의8, 임대인·임차인 각각의 대응 → commercial-rent-arrears-termination
