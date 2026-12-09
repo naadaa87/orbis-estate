@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>환산보증금 기준을 넘는 상가 임차인이 챙길 것</title>
+      <link>https://orbis-estate.com/insights/commercial-lease-over-converted-deposit-threshold</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/commercial-lease-over-converted-deposit-threshold</guid>
+      <pubDate>Wed, 09 Dec 2026 11:00:00 +0900</pubDate>
+      <category>계약·법률</category>
+      <description>서울 9억원 등 환산보증금 기준을 넘는 상가 임대차에서 상가임대차법 어떤 조항이 적용되고 어떤 조항이 빠지는지 표로 정리하고, 우선변제권 대신 보증금을 지키는 전세권·임차권 등기와 계약서 특약을 짚었습니다.</description>
+    </item>
     <item>
       <title>핫플레이스 상권 임대료, 들어가기 전에 따져 볼 구조와 위험</title>
       <link>https://orbis-estate.com/insights/hot-place-trade-area-rent-risk</link>
@@ -318,14 +326,6 @@
       <pubDate>Sat, 31 Oct 2026 11:00:00 +0900</pubDate>
       <category>공실·자산관리</category>
       <description>2026년 5월 시행된 상가 관리비 내역 제공 제도의 요건과 14개 항목, 10만 원 미만 간이 고지, 면적·사용량 배분 계산 예시, 정산서 점검표, 계약서에 적어 둘 관리비 조항을 임대인과 임차인 양쪽에서 정리했습니다.</description>
-    </item>
-    <item>
-      <title>매출 대비 임대료 비율, 점유비용으로 임대료 상한 정하기</title>
-      <link>https://orbis-estate.com/insights/occupancy-cost-ratio-rent-limit</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/occupancy-cost-ratio-rent-limit</guid>
-      <pubDate>Fri, 30 Oct 2026 11:00:00 +0900</pubDate>
-      <category>브랜드·출점</category>
-      <description>매출 대비 임대료 비율을 월세만이 아니라 관리비·보증금·인테리어까지 묶은 점유비용으로 계산하는 법, 손익표에서 임대료 상한을 거꾸로 구하는 순서, 매출 변화에 따른 민감도표, 계약 조건에 반영할 점검 항목을 정리했습니다.</description>
     </item>
   </channel>
 </rss>
