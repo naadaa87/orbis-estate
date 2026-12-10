@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-09T11:01:00+09:00",
+  "generatedAt": "2026-12-10T09:49:00+09:00",
   "posts": [
+    {
+      "slug": "building-sale-process-timeline",
+      "title": "건물 매각 절차와 걸리는 기간, 단계별로 정리",
+      "category": "invest",
+      "status": "scheduled",
+      "url": "/insights/building-sale-process-timeline",
+      "date": "2026-12-10T11:00:00+09:00",
+      "updated": null,
+      "description": "꼬마빌딩·상가 건물 매각 절차를 준비, 매각가 검토, 매수인 찾기, 실사, 계약, 잔금, 거래신고와 양도소득세 신고까지 단계별로 나누고, 단계마다 필요한 서류와 일정이 늘어나는 원인을 표와 체크리스트로 정리했습니다.",
+      "keywords": [
+        "건물 매각 절차",
+        "빌딩 매각 기간",
+        "꼬마빌딩 매각",
+        "건물 매각 서류",
+        "상가 건물 매도 절차"
+      ],
+      "readMin": 7,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "commercial-lease-over-converted-deposit-threshold",
       "title": "환산보증금 기준을 넘는 상가 임차인이 챙길 것",
