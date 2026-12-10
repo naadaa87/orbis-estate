@@ -56,7 +56,7 @@
 
 ## invest · 투자전략 (목)
 - [x] 꼬마빌딩 살 때 드는 세금과 비용 | 꼬마빌딩 취득세 | 취득세 등 4.6%, 중개보수, 등기 비용, 보유세 개요와 계산 예시(가정) → small-building-acquisition-tax-costs
-- [ ] 건물 매각 절차와 걸리는 기간 | 건물 매각 절차 | 준비·가격 검토·마케팅·실사·계약·잔금 단계별 기간과 서류. /guides/building-sale, /valuation 연결
+- [x] 건물 매각 절차와 걸리는 기간 | 건물 매각 절차 | 준비·가격 검토·마케팅·실사·계약·잔금 단계별 기간과 서류. /guides/building-sale, /valuation 연결 → building-sale-process-timeline
 - [x] 꼬마빌딩 대출, LTV·DSCR로 감당 가능한 이자 계산 | 꼬마빌딩 대출 | 계산 예시(가정), 금리 변동 민감도 → small-building-loan-ltv-dscr
 - [x] 개인 매입과 법인 매입, 무엇을 비교해야 하나 | 법인 빌딩 매입 | 세무사 확인 전제, 비교 항목만 → individual-vs-corporate-building-purchase
 - [x] 구분상가 투자와 통건물 투자의 차이 | 구분상가 투자 | 관리·의사결정·환금성 비교 → sectional-retail-vs-whole-building-investment
