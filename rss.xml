@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>쇼핑몰 입점과 가두 매장, 계약 조건부터 비교하기</title>
+      <link>https://orbis-estate.com/insights/shopping-mall-vs-street-store-leasing</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/shopping-mall-vs-street-store-leasing</guid>
+      <pubDate>Fri, 11 Dec 2026 11:00:00 +0900</pubDate>
+      <category>브랜드·출점</category>
+      <description>쇼핑몰·복합시설 입점과 가두 매장을 계약 조건으로 비교했습니다. 고정 임대료와 매출연동 수수료, 특약매입의 차이, 대규모유통업법상 매장임차인 보호, 권리금 적용 제외, 영업시간·관리 규정까지 출점 전 점검표로 정리했습니다.</description>
+    </item>
     <item>
       <title>건물 매각 절차와 걸리는 기간, 단계별로 정리</title>
       <link>https://orbis-estate.com/insights/building-sale-process-timeline</link>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 02 Nov 2026 11:00:00 +0900</pubDate>
       <category>시장동향</category>
       <description>한국부동산원 2026년 3분기 상업용부동산 임대동향조사의 공실률·임대가격지수·투자수익률을 오피스와 상가 유형별로 정리했습니다. 표본 개편으로 달라진 비교 방법, 분기 수익률을 연 단위로 오해하지 않는 법, 내 건물에 대입하는 점검표를 담았습니다.</description>
-    </item>
-    <item>
-      <title>기준금리가 상가·빌딩 시장에 닿는 경로, 10월 동결 이후 읽는 법</title>
-      <link>https://orbis-estate.com/insights/base-rate-commercial-real-estate-impact</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/base-rate-commercial-real-estate-impact</guid>
-      <pubDate>Sun, 01 Nov 2026 11:00:00 +0900</pubDate>
-      <category>시장동향</category>
-      <description>기준금리 부동산 영향을 상가·빌딩 기준으로 정리했습니다. 2026년 10월 연 3.00% 동결 결정문 읽는 법, 대출금리·요구수익률·거래·임차 수요로 이어지는 순서, 금리 0.25%p가 건물값에 주는 영향을 계산 예시(가정)와 점검표로 담았습니다.</description>
     </item>
   </channel>
 </rss>

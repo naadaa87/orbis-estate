@@ -49,13 +49,14 @@
 
 ## 읽을거리
 
-- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 63편, 매일 새 글.
+- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 64편, 매일 새 글.
 - [부동산 용어사전](https://orbis-estate.com/glossary): 임대차·투자·상권·등기 용어 70개, 용어마다 개별 페이지.
 - [자주 묻는 질문](https://orbis-estate.com/faq)
 - [회사 소개](https://orbis-estate.com/about) · [대표 소개](https://orbis-estate.com/leadership)
 
 ### 최근 글
 
+- [쇼핑몰 입점과 가두 매장, 계약 조건부터 비교하기](https://orbis-estate.com/insights/shopping-mall-vs-street-store-leasing): 쇼핑몰·복합시설 입점과 가두 매장을 계약 조건으로 비교했습니다. 고정 임대료와 매출연동 수수료, 특약매입의 차이, 대규모유통업법상 매장임차인 보호, 권리금 적용…
 - [건물 매각 절차와 걸리는 기간, 단계별로 정리](https://orbis-estate.com/insights/building-sale-process-timeline): 꼬마빌딩·상가 건물 매각 절차를 준비, 매각가 검토, 매수인 찾기, 실사, 계약, 잔금, 거래신고와 양도소득세 신고까지 단계별로 나누고, 단계마다 필요한 서류와…
 - [환산보증금 기준을 넘는 상가 임차인이 챙길 것](https://orbis-estate.com/insights/commercial-lease-over-converted-deposit-threshold): 서울 9억원 등 환산보증금 기준을 넘는 상가 임대차에서 상가임대차법 어떤 조항이 적용되고 어떤 조항이 빠지는지 표로 정리하고, 우선변제권 대신 보증금을 지키는…
 - [핫플레이스 상권 임대료, 들어가기 전에 따져 볼 구조와 위험](https://orbis-estate.com/insights/hot-place-trade-area-rent-risk): 핫플레이스 상권 임대료가 어떻게 만들어지고 왜 빠르게 오르는지, 환산보증금 9억원을 넘는 계약에서 5% 인상 상한이 빠지는 이유, 젠트리피케이션 신호를 데이터로…
@@ -67,7 +68,6 @@
 - [상가 묵시적 갱신, 되고 나면 무엇이 달라지나](https://orbis-estate.com/insights/commercial-lease-implied-renewal): 상가 계약이 아무 통지 없이 끝나면 생기는 묵시적 갱신의 요건, 갱신 뒤 1년 기간과 임대료 조건, 임차인의 해지 통고 3개월, 환산보증금 기준을 넘는…
 - [테헤란로 상권, 출근·점심·저녁마다 다른 얼굴 읽는 법](https://orbis-estate.com/insights/teheran-ro-trade-area-time-of-day): 테헤란로 상권은 출근·점심·저녁·주말에 손님과 동선이 크게 달라지는 오피스 상권입니다.
 - [기준금리 3.25% 인상, 빌딩·상가 보유자와 매수인이 점검할 것](https://orbis-estate.com/insights/base-rate-hike-3-25-building-checklist): 한국은행이 2026년 11월 26일 기준금리를 연 3.25%로 올렸습니다. 이번 결정문에서 읽을 대목, 변동금리 대출 이자와 DSCR이 얼마나 달라지는지,…
-- [꼬마빌딩 시세 확인법, 실거래가와 공시지가 배율로 읽기](https://orbis-estate.com/insights/small-building-market-price-check): 꼬마빌딩 시세를 직접 확인하는 순서를 정리했습니다. 실거래가 공개시스템에서 상업업무용 거래를 찾는 법, 토지 평당가와 공시지가 대비 배율 계산 예시(가정),…
 
 ## 파트너
 
