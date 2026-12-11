@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-10T11:01:00+09:00",
+  "generatedAt": "2026-12-11T09:53:00+09:00",
   "posts": [
+    {
+      "slug": "shopping-mall-vs-street-store-leasing",
+      "title": "쇼핑몰 입점과 가두 매장, 계약 조건부터 비교하기",
+      "category": "brand",
+      "status": "scheduled",
+      "url": "/insights/shopping-mall-vs-street-store-leasing",
+      "date": "2026-12-11T11:00:00+09:00",
+      "updated": null,
+      "description": "쇼핑몰·복합시설 입점과 가두 매장을 계약 조건으로 비교했습니다. 고정 임대료와 매출연동 수수료, 특약매입의 차이, 대규모유통업법상 매장임차인 보호, 권리금 적용 제외, 영업시간·관리 규정까지 출점 전 점검표로 정리했습니다.",
+      "keywords": [
+        "쇼핑몰 입점 조건",
+        "쇼핑몰 입점 수수료",
+        "가두 매장",
+        "매출연동 임대료",
+        "대규모유통업법 매장임차인"
+      ],
+      "readMin": 7,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "building-sale-process-timeline",
       "title": "건물 매각 절차와 걸리는 기간, 단계별로 정리",
