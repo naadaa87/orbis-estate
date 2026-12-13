@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T09:52:00+09:00",
+  "generatedAt": "2026-12-13T11:01:00+09:00",
   "posts": [
     {
       "slug": "rent-roll-template-management",
       "title": "렌트롤 작성법, 양식 항목과 매달 볼 관리 지표",
       "category": "asset",
-      "status": "scheduled",
+      "status": "published",
       "url": "/insights/rent-roll-template-management",
       "date": "2026-12-13T11:00:00+09:00",
       "updated": null,
