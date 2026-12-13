@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-11T11:01:00+09:00",
+  "generatedAt": "2026-12-13T09:52:00+09:00",
   "posts": [
+    {
+      "slug": "rent-roll-template-management",
+      "title": "렌트롤 작성법, 양식 항목과 매달 볼 관리 지표",
+      "category": "asset",
+      "status": "scheduled",
+      "url": "/insights/rent-roll-template-management",
+      "date": "2026-12-13T11:00:00+09:00",
+      "updated": null,
+      "description": "상가·중소형 빌딩 건물주가 렌트롤을 직접 만들고 관리하는 법을 정리했습니다. 양식에 넣을 기본 항목, 계약서와 입금 내역으로 맞추는 작성 순서, 공실률·가중평균 잔여기간 계산 예시(가정), 갱신 주기표를 담았습니다.",
+      "keywords": [
+        "렌트롤 작성",
+        "렌트롤 양식",
+        "임대 현황표",
+        "꼬마빌딩 임대 관리",
+        "임대차 만기 관리"
+      ],
+      "readMin": 8,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "shopping-mall-vs-street-store-leasing",
       "title": "쇼핑몰 입점과 가두 매장, 계약 조건부터 비교하기",
