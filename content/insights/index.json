@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-13T11:01:00+09:00",
+  "generatedAt": "2026-12-14T09:52:00+09:00",
   "posts": [
+    {
+      "slug": "new-retail-supply-rent-impact",
+      "title": "신축 상가 공급, 주변 임대료에는 어떻게 닿나",
+      "category": "market",
+      "status": "scheduled",
+      "url": "/insights/new-retail-supply-rent-impact",
+      "date": "2026-12-14T11:00:00+09:00",
+      "updated": null,
+      "description": "신축 상가가 들어설 때 주변 임대료가 오르는 경우와 내려가는 경우를 나눠 정리했습니다. 공급 물량을 세움터·건축물대장·부동산원 공실률로 확인하는 법, 흡수 기간 계산 예시, 임대인과 임차인이 각각 쓸 점검표를 담았습니다.",
+      "keywords": [
+        "상가 공급 과잉",
+        "신축 상가 임대료",
+        "상가 공실률",
+        "집합상가 공실",
+        "상가 공급 확인"
+      ],
+      "readMin": 8,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "rent-roll-template-management",
       "title": "렌트롤 작성법, 양식 항목과 매달 볼 관리 지표",
