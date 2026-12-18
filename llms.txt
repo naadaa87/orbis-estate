@@ -49,13 +49,14 @@
 
 ## 읽을거리
 
-- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 69편, 매일 새 글.
+- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 70편, 매일 새 글.
 - [부동산 용어사전](https://orbis-estate.com/glossary): 임대차·투자·상권·등기 용어 70개, 용어마다 개별 페이지.
 - [자주 묻는 질문](https://orbis-estate.com/faq)
 - [회사 소개](https://orbis-estate.com/about) · [대표 소개](https://orbis-estate.com/leadership)
 
 ### 최근 글
 
+- [오피스 빌딩 1층 카페, 입점 전에 확인할 조건](https://orbis-estate.com/insights/office-building-ground-floor-cafe-conditions): 오피스 빌딩 1층 카페 입점을 앞두고 확인할 조건을 정리했습니다. 주말·야간 영업시간과 출입 통제, 배기·소음 제한, 간판과 건물 앞 공개공지 사용, 반입…
 - [건물 리모델링 수익, 회수 기간으로 판단하는 법](https://orbis-estate.com/insights/remodeling-payback-period-investment): 건물 리모델링 수익을 공사비가 아니라 총투자비와 늘어난 순영업소득으로 계산하는 방법을 정리했습니다.
 - [상가 임대차 특약, 계약서에서 빠뜨리기 쉬운 6가지](https://orbis-estate.com/insights/commercial-lease-special-terms): 상가 임대차 계약서 특약에서 자주 빠지는 업종, 인도·공사 기간, 관리비, 중도해지, 원상복구, 권리금 항목을 정리했습니다.
 - [배달 창업 입지, 홀 매장과 다르게 봐야 할 기준](https://orbis-estate.com/insights/delivery-restaurant-location-criteria): 배달 중심 매장의 입지를 고를 때 배달 권역을 그리는 법, 주방형 점포에서 확인할 건물 조건(용도·면적·덕트·전기·정차 공간), 1층 노출과 임대료를 바꾸는…
@@ -67,7 +68,6 @@
 - [핫플레이스 상권 임대료, 들어가기 전에 따져 볼 구조와 위험](https://orbis-estate.com/insights/hot-place-trade-area-rent-risk): 핫플레이스 상권 임대료가 어떻게 만들어지고 왜 빠르게 오르는지, 환산보증금 9억원을 넘는 계약에서 5% 인상 상한이 빠지는 이유, 젠트리피케이션 신호를 데이터로…
 - [오프라인 매장 입지 트렌드, 체험형 매장이 찾는 자리](https://orbis-estate.com/insights/offline-store-location-experiential-retail): 2026년 10월 온라인쇼핑 거래액은 24조 6,745억원, 모바일 비중은 79.0%였습니다.
 - [사무실 임대료 시세, 어디서 확인하고 어떻게 읽나](https://orbis-estate.com/insights/office-rent-market-price-check): 사무실 임대료 시세를 한국부동산원 통계, 민간 자문사 리포트, 매물 광고에서 각각 어떻게 확인하는지 정리했습니다.
-- [빌딩 관리 위탁, PM과 FM의 업무 범위 나누는 법](https://orbis-estate.com/insights/building-pm-fm-outsourcing-scope): 중소형 빌딩 관리 위탁을 맡기기 전에 자산관리(PM)·임대차 관리(LM)·시설관리(FM)의 업무 범위를 나누는 기준, 위탁해도 소유자에게 남는 법정 의무, 월간…
 
 ## 파트너
 
