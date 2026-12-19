@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-18T11:01:00+09:00",
+  "generatedAt": "2026-12-20T00:05:00+09:00",
   "posts": [
+    {
+      "slug": "building-exterior-common-area-improvement",
+      "title": "상가 건물 외관·공용부 개선, 어디에 먼저 돈을 쓸까",
+      "category": "asset",
+      "status": "scheduled",
+      "url": "/insights/building-exterior-common-area-improvement",
+      "date": "2026-12-20T11:00:00+09:00",
+      "updated": null,
+      "description": "상가 건물 외관과 공용부를 고칠 때 방문자가 지나는 동선 순서로 점검하는 법, 간판 정리와 옥외광고물 허가·신고, 외벽 마감 공사가 대수선이 되는 기준, 우선순위 점수표와 비용 판단 계산 예시(가정)를 정리했습니다.",
+      "keywords": [
+        "상가 건물 외관 개선",
+        "건물 공용부 개선",
+        "상가 간판 정리",
+        "건물 로비 리뉴얼",
+        "외벽 마감재 대수선"
+      ],
+      "readMin": 7,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "office-building-ground-floor-cafe-conditions",
       "title": "오피스 빌딩 1층 카페, 입점 전에 확인할 조건",
