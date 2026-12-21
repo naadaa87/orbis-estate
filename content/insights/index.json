@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-20T11:01:00+09:00",
+  "generatedAt": "2026-12-21T09:51:00+09:00",
   "posts": [
+    {
+      "slug": "building-permit-construction-start-statistics",
+      "title": "건축 인허가·착공 통계로 2~3년 뒤 공급 읽는 법",
+      "category": "market",
+      "status": "scheduled",
+      "url": "/insights/building-permit-construction-start-statistics",
+      "date": "2026-12-21T11:00:00+09:00",
+      "updated": null,
+      "description": "건축 인허가·착공·준공 통계가 각각 무엇을 말하는지, 2025년 전국 수치는 어땠는지, 세움터·국토교통 통계누리·KOSIS에서 용도와 지역을 나눠 조회하는 순서, 시차를 반영한 공급 추정 계산 예시와 해석 점검표를 정리했습니다.",
+      "keywords": [
+        "건축 인허가 통계",
+        "착공 통계",
+        "건축허가 착공 준공",
+        "미래 공급 예측",
+        "상업용 건축물 공급"
+      ],
+      "readMin": 7,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "building-exterior-common-area-improvement",
       "title": "상가 건물 외관·공용부 개선, 어디에 먼저 돈을 쓸까",
