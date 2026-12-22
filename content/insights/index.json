@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-21T11:01:00+09:00",
+  "generatedAt": "2026-12-22T09:51:00+09:00",
   "posts": [
+    {
+      "slug": "trade-area-analysis-indicators",
+      "title": "상권분석 지표 읽는 법: 점포 밀도·1층 비중·지점명 비중",
+      "category": "area",
+      "status": "scheduled",
+      "url": "/insights/trade-area-analysis-indicators",
+      "date": "2026-12-22T11:00:00+09:00",
+      "updated": null,
+      "description": "상권분석 결과에 나오는 점포 밀도, 1층 점포 비중, 지점명 등록 점포 비중, 서울 상권 백분위가 각각 무엇을 세는지, 어디까지 믿고 어디서 멈춰야 하는지 계산 예시와 지표별 판단표로 정리했습니다.",
+      "keywords": [
+        "상권분석 지표",
+        "점포 밀도",
+        "상권분석 해석",
+        "1층 점포 비중",
+        "프랜차이즈 비중",
+        "상가업소 데이터"
+      ],
+      "readMin": 7,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "building-permit-construction-start-statistics",
       "title": "건축 인허가·착공 통계로 2~3년 뒤 공급 읽는 법",
