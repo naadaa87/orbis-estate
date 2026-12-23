@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-22T11:01:00+09:00",
+  "generatedAt": "2026-12-23T09:57:00+09:00",
   "posts": [
+    {
+      "slug": "provisional-deposit-contract-cancellation",
+      "title": "가계약금 반환, 가계약금과 계약금은 어떻게 다른가",
+      "category": "legal",
+      "status": "scheduled",
+      "url": "/insights/provisional-deposit-contract-cancellation",
+      "date": "2026-12-23T11:00:00+09:00",
+      "updated": null,
+      "description": "상가·빌딩 매매나 임대차에서 가계약금을 보낸 뒤 마음이 바뀌었을 때 돌려받을 수 있는지, 계약금 일부만 낸 상태의 해제 기준, 중도금 이후 해제가 막히는 시점을 민법 제565조와 대법원 판결로 정리했습니다.",
+      "keywords": [
+        "가계약금 반환",
+        "가계약금 계약금 차이",
+        "계약금 배액 상환",
+        "민법 제565조 해약금",
+        "가계약 파기"
+      ],
+      "readMin": 7,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "trade-area-analysis-indicators",
       "title": "상권분석 지표 읽는 법: 점포 밀도·1층 비중·지점명 비중",
