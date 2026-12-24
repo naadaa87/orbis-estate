@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>빌딩 가격 산정, 비교·수익·원가 세 가지 방법</title>
+      <link>https://orbis-estate.com/insights/building-valuation-three-approaches</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/building-valuation-three-approaches</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0900</pubDate>
+      <category>투자전략</category>
+      <description>빌딩 가격 산정에 쓰는 비교·수익·원가 세 가지 방법을 감정평가에 관한 규칙 기준으로 정리했습니다. 방법마다 들어가는 숫자와 한계, 세 값이 어긋날 때 읽는 법, 계산 예시(가정)와 매도·매수 전 점검표를 담았습니다.</description>
+    </item>
     <item>
       <title>가계약금 반환, 가계약금과 계약금은 어떻게 다른가</title>
       <link>https://orbis-estate.com/insights/provisional-deposit-contract-cancellation</link>
@@ -318,14 +326,6 @@
       <pubDate>Fri, 13 Nov 2026 11:00:00 +0900</pubDate>
       <category>브랜드·출점</category>
       <description>가맹점 입지 승인 절차를 접수·서면검토·현장조사·승인회의·계약 다섯 단계로 나눠 설계하는 법, 정보공개서 14일·인근가맹점 현황문서 등 가맹사업법 절차와 맞물리는 지점, 임대차 계약 시점과 특약, 반려 기록 양식을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>구분상가 투자와 통건물 투자, 무엇이 다른가</title>
-      <link>https://orbis-estate.com/insights/sectional-retail-vs-whole-building-investment</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/sectional-retail-vs-whole-building-investment</guid>
-      <pubDate>Thu, 12 Nov 2026 11:00:00 +0900</pubDate>
-      <category>투자전략</category>
-      <description>구분상가 투자와 통건물 투자를 관리 구조, 의사결정 권한, 공실 위험, 환금성 네 가지로 비교했습니다. 관리단·관리규약·업종제한처럼 구분상가에만 있는 확인 항목과 공실 집중도 계산 예시(가정), 매입 전 비교표를 담았습니다.</description>
     </item>
   </channel>
 </rss>
