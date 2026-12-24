@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-23T11:01:00+09:00",
+  "generatedAt": "2026-12-24T09:53:00+09:00",
   "posts": [
+    {
+      "slug": "building-valuation-three-approaches",
+      "title": "빌딩 가격 산정, 비교·수익·원가 세 가지 방법",
+      "category": "invest",
+      "status": "scheduled",
+      "url": "/insights/building-valuation-three-approaches",
+      "date": "2026-12-24T11:00:00+09:00",
+      "updated": null,
+      "description": "빌딩 가격 산정에 쓰는 비교·수익·원가 세 가지 방법을 감정평가에 관한 규칙 기준으로 정리했습니다. 방법마다 들어가는 숫자와 한계, 세 값이 어긋날 때 읽는 법, 계산 예시(가정)와 매도·매수 전 점검표를 담았습니다.",
+      "keywords": [
+        "빌딩 가격 산정",
+        "빌딩 가치 평가 방법",
+        "수익환원법",
+        "거래사례비교법",
+        "원가법",
+        "꼬마빌딩 가격"
+      ],
+      "readMin": 8,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "provisional-deposit-contract-cancellation",
       "title": "가계약금 반환, 가계약금과 계약금은 어떻게 다른가",
