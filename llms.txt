@@ -49,13 +49,14 @@
 
 ## 읽을거리
 
-- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 75편, 매일 새 글.
+- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 76편, 매일 새 글.
 - [부동산 용어사전](https://orbis-estate.com/glossary): 임대차·투자·상권·등기 용어 70개, 용어마다 개별 페이지.
 - [자주 묻는 질문](https://orbis-estate.com/faq)
 - [회사 소개](https://orbis-estate.com/about) · [대표 소개](https://orbis-estate.com/leadership)
 
 ### 최근 글
 
+- [매장 상권 겹침, 출점 간격과 잠식을 점검하는 법](https://orbis-estate.com/insights/store-trade-area-overlap-cannibalization): 새 매장이 기존 매장 고객을 얼마나 가져가는지 미리 따져 보는 법을 정리했습니다. 반경 원 대신 실제 상권으로 겹침을 보는 순서, 가맹사업법 영업지역 조항,…
 - [빌딩 가격 산정, 비교·수익·원가 세 가지 방법](https://orbis-estate.com/insights/building-valuation-three-approaches): 빌딩 가격 산정에 쓰는 비교·수익·원가 세 가지 방법을 감정평가에 관한 규칙 기준으로 정리했습니다.
 - [가계약금 반환, 가계약금과 계약금은 어떻게 다른가](https://orbis-estate.com/insights/provisional-deposit-contract-cancellation): 상가·빌딩 매매나 임대차에서 가계약금을 보낸 뒤 마음이 바뀌었을 때 돌려받을 수 있는지, 계약금 일부만 낸 상태의 해제 기준, 중도금 이후 해제가 막히는 시점을…
 - [상권분석 지표 읽는 법: 점포 밀도·1층 비중·지점명 비중](https://orbis-estate.com/insights/trade-area-analysis-indicators): 상권분석 결과에 나오는 점포 밀도, 1층 점포 비중, 지점명 등록 점포 비중, 서울 상권 백분위가 각각 무엇을 세는지, 어디까지 믿고 어디서 멈춰야 하는지 계산…
@@ -67,7 +68,6 @@
 - [배달 창업 입지, 홀 매장과 다르게 봐야 할 기준](https://orbis-estate.com/insights/delivery-restaurant-location-criteria): 배달 중심 매장의 입지를 고를 때 배달 권역을 그리는 법, 주방형 점포에서 확인할 건물 조건(용도·면적·덕트·전기·정차 공간), 1층 노출과 임대료를 바꾸는…
 - [신축 상가 공급, 주변 임대료에는 어떻게 닿나](https://orbis-estate.com/insights/new-retail-supply-rent-impact): 신축 상가가 들어설 때 주변 임대료가 오르는 경우와 내려가는 경우를 나눠 정리했습니다.
 - [렌트롤 작성법, 양식 항목과 매달 볼 관리 지표](https://orbis-estate.com/insights/rent-roll-template-management): 상가·중소형 빌딩 건물주가 렌트롤을 직접 만들고 관리하는 법을 정리했습니다. 양식에 넣을 기본 항목, 계약서와 입금 내역으로 맞추는 작성 순서, 공실률·가중평균…
-- [쇼핑몰 입점과 가두 매장, 계약 조건부터 비교하기](https://orbis-estate.com/insights/shopping-mall-vs-street-store-leasing): 쇼핑몰·복합시설 입점과 가두 매장을 계약 조건으로 비교했습니다. 고정 임대료와 매출연동 수수료, 특약매입의 차이, 대규모유통업법상 매장임차인 보호, 권리금 적용…
 
 ## 파트너
 

@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>매장 상권 겹침, 출점 간격과 잠식을 점검하는 법</title>
+      <link>https://orbis-estate.com/insights/store-trade-area-overlap-cannibalization</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/store-trade-area-overlap-cannibalization</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 +0900</pubDate>
+      <category>브랜드·출점</category>
+      <description>새 매장이 기존 매장 고객을 얼마나 가져가는지 미리 따져 보는 법을 정리했습니다. 반경 원 대신 실제 상권으로 겹침을 보는 순서, 가맹사업법 영업지역 조항, 잠식 계산 예시(가정), 출점 간격 기준을 정할 때 함께 정할 항목을 담았습니다.</description>
+    </item>
     <item>
       <title>빌딩 가격 산정, 비교·수익·원가 세 가지 방법</title>
       <link>https://orbis-estate.com/insights/building-valuation-three-approaches</link>
@@ -318,14 +326,6 @@
       <pubDate>Sat, 14 Nov 2026 11:00:00 +0900</pubDate>
       <category>공실·자산관리</category>
       <description>빈 층을 팝업스토어·공유오피스·촬영 스튜디오로 단기 활용할 때 건물주가 따져야 할 계약 형태, 건축물대장 용도 확인, 장기 임대에 미치는 영향, 조기 종료 조항을 비교표와 계산 예시(가정), 점검 체크리스트로 정리했습니다.</description>
-    </item>
-    <item>
-      <title>가맹점 입지 승인 절차, 본사 기준표와 승인 단계 설계</title>
-      <link>https://orbis-estate.com/insights/franchise-site-approval-process</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/franchise-site-approval-process</guid>
-      <pubDate>Fri, 13 Nov 2026 11:00:00 +0900</pubDate>
-      <category>브랜드·출점</category>
-      <description>가맹점 입지 승인 절차를 접수·서면검토·현장조사·승인회의·계약 다섯 단계로 나눠 설계하는 법, 정보공개서 14일·인근가맹점 현황문서 등 가맹사업법 절차와 맞물리는 지점, 임대차 계약 시점과 특약, 반려 기록 양식을 정리했습니다.</description>
     </item>
   </channel>
 </rss>
