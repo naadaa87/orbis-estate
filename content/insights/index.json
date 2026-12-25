@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-24T11:01:00+09:00",
+  "generatedAt": "2026-12-25T09:57:00+09:00",
   "posts": [
+    {
+      "slug": "store-trade-area-overlap-cannibalization",
+      "title": "매장 상권 겹침, 출점 간격과 잠식을 점검하는 법",
+      "category": "brand",
+      "status": "scheduled",
+      "url": "/insights/store-trade-area-overlap-cannibalization",
+      "date": "2026-12-25T11:00:00+09:00",
+      "updated": null,
+      "description": "새 매장이 기존 매장 고객을 얼마나 가져가는지 미리 따져 보는 법을 정리했습니다. 반경 원 대신 실제 상권으로 겹침을 보는 순서, 가맹사업법 영업지역 조항, 잠식 계산 예시(가정), 출점 간격 기준을 정할 때 함께 정할 항목을 담았습니다.",
+      "keywords": [
+        "매장 상권 겹침",
+        "상권 잠식",
+        "출점 간격",
+        "영업지역 침해",
+        "가맹점 영업지역"
+      ],
+      "readMin": 8,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "building-valuation-three-approaches",
       "title": "빌딩 가격 산정, 비교·수익·원가 세 가지 방법",
