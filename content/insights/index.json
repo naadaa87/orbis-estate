@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-25T11:01:00+09:00",
+  "generatedAt": "2026-12-26T09:57:00+09:00",
   "posts": [
+    {
+      "slug": "building-sale-lease-expiry-vacancy-preparation",
+      "title": "빌딩 매각 전 임대차 정리, 만기 분산과 공실 처리",
+      "category": "asset",
+      "status": "scheduled",
+      "url": "/insights/building-sale-lease-expiry-vacancy-preparation",
+      "date": "2026-12-26T11:00:00+09:00",
+      "updated": null,
+      "description": "빌딩 매각을 앞둔 건물주가 매수인 관점에서 임대차를 정리하는 법을 담았습니다. 만기가 몰린 계약의 재계약 기간 정하기, 공실을 채우고 팔지 비우고 팔지 비교, 갱신요구권·권리금 같은 법적 한계, 매각 12개월 전 일정표를 정리했습니다.",
+      "keywords": [
+        "빌딩 매각 전 임대",
+        "매각 전 임대차 정리",
+        "꼬마빌딩 매각 공실",
+        "임대차 만기 분산",
+        "건물 매각 명도"
+      ],
+      "readMin": 9,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "store-trade-area-overlap-cannibalization",
       "title": "매장 상권 겹침, 출점 간격과 잠식을 점검하는 법",
