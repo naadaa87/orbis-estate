@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>소비자물가와 상가 임대료, 인상 여력을 숫자로 읽는 법</title>
+      <link>https://orbis-estate.com/insights/cpi-commercial-rent-increase-capacity</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/cpi-commercial-rent-increase-capacity</guid>
+      <pubDate>Mon, 28 Dec 2026 11:00:00 +0900</pubDate>
+      <category>시장동향</category>
+      <description>2026년 11월 소비자물가 상승률 2.7%를 상가 재계약에 그대로 대입해도 될까요. 소비자물가지수와 한국부동산원 상가 임대가격지수의 차이, 5% 상한과의 관계, 계산 예시(가정)와 협상 전 점검표를 정리했습니다.</description>
+    </item>
     <item>
       <title>자영업 폐업률 통계, 숫자마다 뜻이 다릅니다</title>
       <link>https://orbis-estate.com/insights/small-business-opening-closure-statistics</link>
@@ -318,14 +326,6 @@
       <pubDate>Tue, 17 Nov 2026 11:00:00 +0900</pubDate>
       <category>상권분석</category>
       <description>경쟁점 분석은 주변 가게 수를 세는 데서 끝나면 판단에 쓰기 어렵습니다. 직접·간접 경쟁점을 나누는 기준, 거리·규모·가격대·대기 줄을 같은 양식으로 적는 법, 공개 데이터와 현장 기록을 맞춰 보는 순서와 조사표를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>서울 상권변화지표 해석법, LL·LH·HL·HH가 말해 주는 것</title>
-      <link>https://orbis-estate.com/insights/seoul-trade-area-change-index</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/seoul-trade-area-change-index</guid>
-      <pubDate>Mon, 16 Nov 2026 11:00:00 +0900</pubDate>
-      <category>시장동향</category>
-      <description>서울시 상권분석서비스의 상권변화지표를 업종 선택과 임대 전략에 쓰는 법을 정리했습니다. 생존·폐업 사업체 평균 영업기간으로 나뉘는 LL·LH·HL·HH 네 등급의 뜻, 갱신 주기, 잘못 읽기 쉬운 지점과 등급별 점검표를 담았습니다.</description>
     </item>
   </channel>
 </rss>
