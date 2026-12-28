@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-27T11:01:00+09:00",
+  "generatedAt": "2026-12-28T09:57:00+09:00",
   "posts": [
+    {
+      "slug": "cpi-commercial-rent-increase-capacity",
+      "title": "소비자물가와 상가 임대료, 인상 여력을 숫자로 읽는 법",
+      "category": "market",
+      "status": "scheduled",
+      "url": "/insights/cpi-commercial-rent-increase-capacity",
+      "date": "2026-12-28T11:00:00+09:00",
+      "updated": null,
+      "description": "2026년 11월 소비자물가 상승률 2.7%를 상가 재계약에 그대로 대입해도 될까요. 소비자물가지수와 한국부동산원 상가 임대가격지수의 차이, 5% 상한과의 관계, 계산 예시(가정)와 협상 전 점검표를 정리했습니다.",
+      "keywords": [
+        "소비자물가 임대료",
+        "상가 임대료 인상률",
+        "상가 임대가격지수",
+        "소비자물가 상승률",
+        "상가 재계약 임대료"
+      ],
+      "readMin": 7,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "small-business-opening-closure-statistics",
       "title": "자영업 폐업률 통계, 숫자마다 뜻이 다릅니다",
