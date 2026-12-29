@@ -49,13 +49,14 @@
 
 ## 읽을거리
 
-- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 79편, 매일 새 글.
+- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 80편, 매일 새 글.
 - [부동산 용어사전](https://orbis-estate.com/glossary): 임대차·투자·상권·등기 용어 70개, 용어마다 개별 페이지.
 - [자주 묻는 질문](https://orbis-estate.com/faq)
 - [회사 소개](https://orbis-estate.com/about) · [대표 소개](https://orbis-estate.com/leadership)
 
 ### 최근 글
 
+- [골목상권과 대로변 상권, 임대료와 업종은 어떻게 갈리나](https://orbis-estate.com/insights/alley-vs-main-street-retail-rent-business-mix): 골목상권과 대로변 상권은 손님이 오는 이유가 달라 임대료 구조와 맞는 업종도 다릅니다.
 - [소비자물가와 상가 임대료, 인상 여력을 숫자로 읽는 법](https://orbis-estate.com/insights/cpi-commercial-rent-increase-capacity): 2026년 11월 소비자물가 상승률 2.7%를 상가 재계약에 그대로 대입해도 될까요.
 - [자영업 폐업률 통계, 숫자마다 뜻이 다릅니다](https://orbis-estate.com/insights/small-business-opening-closure-statistics): 자영업 폐업률 통계는 국세청 폐업자, 국가데이터처 소멸기업, 서울시 상권분석 폐업률이 서로 다른 기준으로 셉니다.
 - [빌딩 매각 전 임대차 정리, 만기 분산과 공실 처리](https://orbis-estate.com/insights/building-sale-lease-expiry-vacancy-preparation): 빌딩 매각을 앞둔 건물주가 매수인 관점에서 임대차를 정리하는 법을 담았습니다. 만기가 몰린 계약의 재계약 기간 정하기, 공실을 채우고 팔지 비우고 팔지 비교,…
@@ -67,7 +68,6 @@
 - [상가 건물 외관·공용부 개선, 어디에 먼저 돈을 쓸까](https://orbis-estate.com/insights/building-exterior-common-area-improvement): 상가 건물 외관과 공용부를 고칠 때 방문자가 지나는 동선 순서로 점검하는 법, 간판 정리와 옥외광고물 허가·신고, 외벽 마감 공사가 대수선이 되는 기준,…
 - [오피스 빌딩 1층 카페, 입점 전에 확인할 조건](https://orbis-estate.com/insights/office-building-ground-floor-cafe-conditions): 오피스 빌딩 1층 카페 입점을 앞두고 확인할 조건을 정리했습니다. 주말·야간 영업시간과 출입 통제, 배기·소음 제한, 간판과 건물 앞 공개공지 사용, 반입…
 - [건물 리모델링 수익, 회수 기간으로 판단하는 법](https://orbis-estate.com/insights/remodeling-payback-period-investment): 건물 리모델링 수익을 공사비가 아니라 총투자비와 늘어난 순영업소득으로 계산하는 방법을 정리했습니다.
-- [상가 임대차 특약, 계약서에서 빠뜨리기 쉬운 6가지](https://orbis-estate.com/insights/commercial-lease-special-terms): 상가 임대차 계약서 특약에서 자주 빠지는 업종, 인도·공사 기간, 관리비, 중도해지, 원상복구, 권리금 항목을 정리했습니다.
 
 ## 파트너
 
