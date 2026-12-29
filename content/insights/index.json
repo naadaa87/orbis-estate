@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-28T11:01:00+09:00",
+  "generatedAt": "2026-12-29T09:52:00+09:00",
   "posts": [
+    {
+      "slug": "alley-vs-main-street-retail-rent-business-mix",
+      "title": "골목상권과 대로변 상권, 임대료와 업종은 어떻게 갈리나",
+      "category": "area",
+      "status": "scheduled",
+      "url": "/insights/alley-vs-main-street-retail-rent-business-mix",
+      "date": "2026-12-29T11:00:00+09:00",
+      "updated": null,
+      "description": "골목상권과 대로변 상권은 손님이 오는 이유가 달라 임대료 구조와 맞는 업종도 다릅니다. 서울시 상권분석서비스의 골목상권 기준, 노출·임대료·업종 비교표, 계산 예시(가정), 계약 전 점검 질문을 정리했습니다.",
+      "keywords": [
+        "골목상권 창업",
+        "대로변 상가 임대료",
+        "골목상권 기준",
+        "이면도로 상가",
+        "생활밀접업종"
+      ],
+      "readMin": 7,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "cpi-commercial-rent-increase-capacity",
       "title": "소비자물가와 상가 임대료, 인상 여력을 숫자로 읽는 법",
