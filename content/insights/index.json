@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-29T11:01:00+09:00",
+  "generatedAt": "2026-12-30T09:58:00+09:00",
   "posts": [
+    {
+      "slug": "brokerage-property-confirmation-statement",
+      "title": "중개대상물 확인·설명서, 서명 전에 읽어야 할 칸들",
+      "category": "legal",
+      "status": "scheduled",
+      "url": "/insights/brokerage-property-confirmation-statement",
+      "date": "2026-12-30T11:00:00+09:00",
+      "updated": null,
+      "description": "상가·사무실·빌딩 계약 때 받는 중개대상물 확인·설명서를 항목별로 읽는 법을 정리했습니다. 권리관계, 공법상 제한, 시설물 상태, 중개보수 칸에서 무엇을 대조해야 하는지와 서명 전 점검표를 담았습니다.",
+      "keywords": [
+        "중개대상물 확인설명서",
+        "확인설명서 읽는 법",
+        "비주거용 확인설명서",
+        "공인중개사 확인설명 의무",
+        "상가 계약 서류"
+      ],
+      "readMin": 9,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "alley-vs-main-street-retail-rent-business-mix",
       "title": "골목상권과 대로변 상권, 임대료와 업종은 어떻게 갈리나",
