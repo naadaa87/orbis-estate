@@ -19,6 +19,7 @@
 import { leadDb, ensureSchema } from '../lead.js';
 import { computeKpi, computeMembers } from '../t.js';
 import { handleDesk } from '../../_lib/desk.js';
+import { ssoTicketOk, ssoGo } from '../../_lib/family-sso.js';
 
 const COOKIE = 'orbis_admin';
 const SESSION_HOURS = 12;
@@ -59,6 +60,11 @@ async function secretOf(env) {
 function getCookie(req, name) {
   const m = (req.headers.get('Cookie') || '').match(new RegExp(`(?:^|;\\s*)${name}=([^;]+)`));
   return m ? decodeURIComponent(m[1]) : null;
+}
+async function sessionCookie(env) {
+  const exp = Date.now() + SESSION_HOURS * 3600e3;
+  const sig = await hmac(await secretOf(env), `admin|${exp}`);
+  return `${COOKIE}=${exp}.${sig}; Path=/api/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=${SESSION_HOURS * 3600}`;
 }
 async function isAuthed(req, env) {
   const v = getCookie(req, COOKIE); if (!v) return false;
@@ -205,6 +211,8 @@ export async function onRequest(context) {
   const url = new URL(request.url);
 
   if (!env.ADMIN_PASSWORD) return json({ ok: false, error: 'not_configured', message: 'Cloudflare에 ADMIN_PASSWORD가 등록되지 않았습니다.' }, 503);
+  // choisijun.com 통합 관리자 로그인 — 폼으로 들어오므로 헤더 대신 서명된 표로 확인
+  if (route === '/sso' && method === 'POST') return ssoGo('/admin/', (await ssoTicketOk(request, 'orbis')) ? [await sessionCookie(env)] : []);
   if (method !== 'GET' && request.headers.get('X-Orbis-Admin') !== '1') return json({ ok: false, error: 'bad_request' }, 400);
 
   // 로그인 · 로그아웃
@@ -212,9 +220,7 @@ export async function onRequest(context) {
     let body = {}; try { body = await request.json(); } catch {}
     const ok = safeEqual(String(body.password || ''), env.ADMIN_PASSWORD);
     if (!ok) { await new Promise((r) => setTimeout(r, 900)); return json({ ok: false, error: 'wrong_password', message: '비밀번호가 맞지 않습니다.' }, 401); }
-    const exp = Date.now() + SESSION_HOURS * 3600e3;
-    const sig = await hmac(await secretOf(env), `admin|${exp}`);
-    return json({ ok: true }, 200, { 'Set-Cookie': `${COOKIE}=${exp}.${sig}; Path=/api/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=${SESSION_HOURS * 3600}` });
+    return json({ ok: true }, 200, { 'Set-Cookie': await sessionCookie(env) });
   }
   if (route === '/logout') return json({ ok: true }, 200, { 'Set-Cookie': `${COOKIE}=; Path=/api/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=0` });
 
