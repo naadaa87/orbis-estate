@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-30T11:01:00+09:00",
+  "generatedAt": "2026-12-31T09:52:00+09:00",
   "posts": [
+    {
+      "slug": "official-land-price-appraisal-market-price-difference",
+      "title": "공시지가·감정가·시세는 왜 다를까, 빌딩 가격 세 가지",
+      "category": "invest",
+      "status": "scheduled",
+      "url": "/insights/official-land-price-appraisal-market-price-difference",
+      "date": "2026-12-31T11:00:00+09:00",
+      "updated": null,
+      "description": "공시지가·감정가·시세가 왜 서로 다른지 법령 기준으로 정리했습니다. 세 가격의 산정 주체와 목적, 세금·대출·상속·경매에서 어떤 숫자가 쓰이는지, 중소형 빌딩 계산 예시(가정)와 상황별 점검표를 담았습니다.",
+      "keywords": [
+        "공시지가 시세 차이",
+        "감정가 시세 차이",
+        "감정평가액",
+        "기준시가",
+        "꼬마빌딩 상속 감정평가"
+      ],
+      "readMin": 8,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "brokerage-property-confirmation-statement",
       "title": "중개대상물 확인·설명서, 서명 전에 읽어야 할 칸들",
