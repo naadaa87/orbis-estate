@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-31T11:01:00+09:00",
+  "generatedAt": "2027-01-01T09:52:00+09:00",
   "posts": [
+    {
+      "slug": "store-relocation-renewal-decision",
+      "title": "매장 이전·리뉴얼, 언제 어떻게 판단할까",
+      "category": "brand",
+      "status": "scheduled",
+      "url": "/insights/store-relocation-renewal-decision",
+      "date": "2027-01-01T11:00:00+09:00",
+      "updated": null,
+      "description": "매장을 옮길지, 그 자리에서 리뉴얼할지, 지금처럼 둘지 정할 때 보는 데이터 신호와 판단 순서를 정리했습니다. 상가임대차법 갱신요구·권리금 회수 일정, 가맹점 점포환경개선 비용 분담 기준, 비용 비교 계산 예시(가정)를 담았습니다.",
+      "keywords": [
+        "매장 이전 시기",
+        "매장 리뉴얼",
+        "매장 이전 판단",
+        "점포환경개선 비용",
+        "가맹점 리뉴얼"
+      ],
+      "readMin": 8,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "official-land-price-appraisal-market-price-difference",
       "title": "공시지가·감정가·시세는 왜 다를까, 빌딩 가격 세 가지",
