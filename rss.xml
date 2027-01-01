@@ -5,8 +5,16 @@
     <link>https://orbis-estate.com/</link>
     <description>강남 부동산 중개법인 오르비스의 부동산 시장동향·투자·상권분석·점포개발·계약/법률·자산관리 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://orbis-estate.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>매장 이전·리뉴얼, 언제 어떻게 판단할까</title>
+      <link>https://orbis-estate.com/insights/store-relocation-renewal-decision</link>
+      <guid isPermaLink="true">https://orbis-estate.com/insights/store-relocation-renewal-decision</guid>
+      <pubDate>Fri, 01 Jan 2027 11:00:00 +0900</pubDate>
+      <category>브랜드·출점</category>
+      <description>매장을 옮길지, 그 자리에서 리뉴얼할지, 지금처럼 둘지 정할 때 보는 데이터 신호와 판단 순서를 정리했습니다. 상가임대차법 갱신요구·권리금 회수 일정, 가맹점 점포환경개선 비용 분담 기준, 비용 비교 계산 예시(가정)를 담았습니다.</description>
+    </item>
     <item>
       <title>공시지가·감정가·시세는 왜 다를까, 빌딩 가격 세 가지</title>
       <link>https://orbis-estate.com/insights/official-land-price-appraisal-market-price-difference</link>
@@ -318,14 +326,6 @@
       <pubDate>Sat, 21 Nov 2026 11:00:00 +0900</pubDate>
       <category>공실·자산관리</category>
       <description>상가 임차인 재계약과 새 임차인 유치 중 무엇이 나은지 공실 기간·렌트프리·중개보수·수선비를 넣은 계산 예시(가정)로 비교하고, 갱신요구권과 5% 증액 상한, 권리금 회수기회 보호까지 함께 정리했습니다.</description>
-    </item>
-    <item>
-      <title>직영점과 가맹점, 브랜드 확장 순서 정하는 법</title>
-      <link>https://orbis-estate.com/insights/franchise-direct-store-expansion-order</link>
-      <guid isPermaLink="true">https://orbis-estate.com/insights/franchise-direct-store-expansion-order</guid>
-      <pubDate>Fri, 20 Nov 2026 11:00:00 +0900</pubDate>
-      <category>브랜드·출점</category>
-      <description>프랜차이즈 직영점을 몇 곳, 얼마나 운영한 뒤 가맹을 열지 판단하는 기준을 정리했습니다. 가맹사업법의 직영점 1년 운영 요건, 지역 테스트 설계, 운영 역량 점검표, 직영·가맹 확장 단계표를 담았습니다.</description>
     </item>
   </channel>
 </rss>

@@ -49,13 +49,14 @@
 
 ## 읽을거리
 
-- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 82편, 매일 새 글.
+- [인사이트](https://orbis-estate.com/insights): 시장 동향·투자·상권분석·계약·법률 실무 글 83편, 매일 새 글.
 - [부동산 용어사전](https://orbis-estate.com/glossary): 임대차·투자·상권·등기 용어 70개, 용어마다 개별 페이지.
 - [자주 묻는 질문](https://orbis-estate.com/faq)
 - [회사 소개](https://orbis-estate.com/about) · [대표 소개](https://orbis-estate.com/leadership)
 
 ### 최근 글
 
+- [매장 이전·리뉴얼, 언제 어떻게 판단할까](https://orbis-estate.com/insights/store-relocation-renewal-decision): 매장을 옮길지, 그 자리에서 리뉴얼할지, 지금처럼 둘지 정할 때 보는 데이터 신호와 판단 순서를 정리했습니다.
 - [공시지가·감정가·시세는 왜 다를까, 빌딩 가격 세 가지](https://orbis-estate.com/insights/official-land-price-appraisal-market-price-difference): 공시지가·감정가·시세가 왜 서로 다른지 법령 기준으로 정리했습니다. 세 가격의 산정 주체와 목적, 세금·대출·상속·경매에서 어떤 숫자가 쓰이는지, 중소형 빌딩…
 - [중개대상물 확인·설명서, 서명 전에 읽어야 할 칸들](https://orbis-estate.com/insights/brokerage-property-confirmation-statement): 상가·사무실·빌딩 계약 때 받는 중개대상물 확인·설명서를 항목별로 읽는 법을 정리했습니다.
 - [골목상권과 대로변 상권, 임대료와 업종은 어떻게 갈리나](https://orbis-estate.com/insights/alley-vs-main-street-retail-rent-business-mix): 골목상권과 대로변 상권은 손님이 오는 이유가 달라 임대료 구조와 맞는 업종도 다릅니다.
@@ -67,7 +68,6 @@
 - [가계약금 반환, 가계약금과 계약금은 어떻게 다른가](https://orbis-estate.com/insights/provisional-deposit-contract-cancellation): 상가·빌딩 매매나 임대차에서 가계약금을 보낸 뒤 마음이 바뀌었을 때 돌려받을 수 있는지, 계약금 일부만 낸 상태의 해제 기준, 중도금 이후 해제가 막히는 시점을…
 - [상권분석 지표 읽는 법: 점포 밀도·1층 비중·지점명 비중](https://orbis-estate.com/insights/trade-area-analysis-indicators): 상권분석 결과에 나오는 점포 밀도, 1층 점포 비중, 지점명 등록 점포 비중, 서울 상권 백분위가 각각 무엇을 세는지, 어디까지 믿고 어디서 멈춰야 하는지 계산…
 - [건축 인허가·착공 통계로 2~3년 뒤 공급 읽는 법](https://orbis-estate.com/insights/building-permit-construction-start-statistics): 건축 인허가·착공·준공 통계가 각각 무엇을 말하는지, 2025년 전국 수치는 어땠는지, 세움터·국토교통 통계누리·KOSIS에서 용도와 지역을 나눠 조회하는…
-- [상가 건물 외관·공용부 개선, 어디에 먼저 돈을 쓸까](https://orbis-estate.com/insights/building-exterior-common-area-improvement): 상가 건물 외관과 공용부를 고칠 때 방문자가 지나는 동선 순서로 점검하는 법, 간판 정리와 옥외광고물 허가·신고, 외벽 마감 공사가 대수선이 되는 기준,…
 
 ## 파트너
 
