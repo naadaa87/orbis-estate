@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2027-01-01T11:01:00+09:00",
+  "generatedAt": "2027-01-02T09:59:00+09:00",
   "posts": [
+    {
+      "slug": "building-legal-inspection-annual-calendar",
+      "title": "건물 법정 점검 연간 캘린더, 소방·승강기·저수조 일정 짜는 법",
+      "category": "asset",
+      "status": "scheduled",
+      "url": "/insights/building-legal-inspection-annual-calendar",
+      "date": "2027-01-02T11:00:00+09:00",
+      "updated": null,
+      "description": "상가·중소형 빌딩 건물주가 챙겨야 할 법정 점검을 주기별로 정리했습니다. 소방시설 작동점검·종합점검 시기, 승강기 자체점검과 검사, 저수조·정화조 청소, 건축물 정기점검 대상과 주기, 사용승인 월로 만드는 연간 캘린더 예시를 담았습니다.",
+      "keywords": [
+        "건물 법정 점검",
+        "소방시설 자체점검 시기",
+        "승강기 자체점검",
+        "저수조 청소 주기",
+        "건축물 정기점검",
+        "건물 관리 일정표"
+      ],
+      "readMin": 8,
+      "warnings": [],
+      "errors": []
+    },
     {
       "slug": "store-relocation-renewal-decision",
       "title": "매장 이전·리뉴얼, 언제 어떻게 판단할까",
